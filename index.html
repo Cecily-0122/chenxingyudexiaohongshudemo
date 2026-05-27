@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>适配透镜 Demo</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <section class="phone" aria-label="小红书笔记页 Demo">
+        <header class="topbar">
+          <button class="icon-btn" aria-label="返回">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18 9 12l6-6" /></svg>
+          </button>
+          <div class="author">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=96&q=80" alt="" />
+            <span>春卷</span>
+          </div>
+          <button class="follow">关注</button>
+          <button class="icon-btn" aria-label="分享">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7" /><path d="m16 6-4-4-4 4" /><path d="M12 2v14" /></svg>
+          </button>
+        </header>
+
+        <div class="feed" id="feed">
+          <section class="note">
+            <div class="photo-wrap">
+              <img class="hero-photo real-outfit" src="./outfit-real.jpeg" alt="镜前白色上衣和浅蓝低腰直筒裤穿搭" />
+              <button class="item-pin selected" id="itemPin" aria-label="选中低腰晴空蓝直筒裤">
+                <span>低腰晴空蓝直筒裤</span>
+              </button>
+            </div>
+            <div class="dots" aria-hidden="true">
+              <span class="active"></span><span></span><span></span><span></span>
+            </div>
+            <article class="caption">
+              <h1>Veryrareme 美之</h1>
+              <p>
+                veryrareme污药你<br />
+                怎么那么会做衣服<br />
+                这身穿上堪比是人生套装！！<br />
+                莱赛尔亚麻一字领 + 低腰晴空蓝直筒裤<br />
+                巨巨巨好看 勾勒腰线 高智感拉满<br />
+                污药家的裤子更是不用多说<br />
+                版型特别好 舒适感太强了
+              </p>
+              <p class="tags">#veryrareme #ootd每日穿搭 #小个子穿搭 #低腰牛仔裤</p>
+            </article>
+          </section>
+
+          <section class="comments" aria-label="评论区">
+            <div class="ai-bubble">
+              <div class="ai-avatar" aria-hidden="true"></div>
+              <p><b>点点：</b>这条裤子的尺码/版型，82人聊过，要不要帮你看看适不适合你？</p>
+              <button id="openLens">看看</button>
+            </div>
+            <div class="comment pinned">
+              <img src="https://images.unsplash.com/photo-1524503033411-c9566986fc8f?auto=format&fit=crop&w=80&q=80" alt="" />
+              <div>
+                <div class="meta"><strong>春卷</strong><em>作者</em></div>
+                <p>一套都是 veryrareme</p>
+                <span>05-08 江苏  回复</span>
+              </div>
+              <button aria-label="点赞">4</button>
+            </div>
+            <div class="comment">
+              <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=80&q=80" alt="" />
+              <div>
+                <div class="meta"><strong>满杯大橘（减脂版）</strong></div>
+                <p>是垂感那种嘛</p>
+                <span>05-20 广东  回复</span>
+                <div class="reply"><b>春卷</b><em>作者</em><p>裤子嘛，是垂感的</p></div>
+              </div>
+              <button aria-label="点赞">12</button>
+            </div>
+            <div class="comment">
+              <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=80&q=80" alt="" />
+              <div>
+                <div class="meta"><strong>YaN</strong></div>
+                <p>肩宽穿会显吗</p>
+                <span>2天前 陕西  回复</span>
+                <div class="reply"><b>春卷</b><em>作者</em><p>宝宝我肩宽 40 🥵</p></div>
+              </div>
+              <button aria-label="点赞">8</button>
+            </div>
+            <div class="comment">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=80&q=80" alt="" />
+              <div>
+                <div class="meta"><strong>adddle</strong></div>
+                <p>裤子是哪条呀</p>
+                <span>05-08 江西  回复</span>
+                <div class="reply"><b>春卷</b><em>作者</em><p>低腰晴空蓝๑！</p></div>
+              </div>
+              <button aria-label="点赞">1</button>
+            </div>
+            <div class="comment">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&q=80" alt="" />
+              <div>
+                <div class="meta"><strong>老油头111</strong></div>
+                <p>硬吗</p>
+                <span>05-13 贵州  回复</span>
+                <div class="reply"><b>春卷</b><em>作者</em><p>个人感觉 不硬</p></div>
+              </div>
+              <button aria-label="点赞">5</button>
+            </div>
+            <div class="comment">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=80&q=80" alt="" />
+              <div>
+                <div class="meta"><strong>小猫哥_命好版</strong></div>
+                <p>鞋子是什么呀宝宝</p>
+                <span>05-10 河北  回复</span>
+                <div class="reply"><b>春卷</b><em>作者</em><p>quad 马丁</p></div>
+              </div>
+              <button aria-label="点赞">1</button>
+            </div>
+            <div class="comment">
+              <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=80&q=80" alt="" />
+              <div>
+                <div class="meta"><strong>momo</strong></div>
+                <p>这个裤子会卡屁股缝吗</p>
+                <span>05-17 安徽  回复</span>
+                <div class="reply"><b>春卷</b><em>作者</em><p>不卡</p></div>
+              </div>
+              <button aria-label="点赞">2</button>
+            </div>
+            <div class="comment">
+              <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=80&q=80" alt="" />
+              <div>
+                <div class="meta"><strong>passionfruit</strong></div>
+                <p>宝宝你好高！穿这套好立挺！</p>
+                <span>05-08 广东  回复</span>
+                <div class="reply"><b>春卷</b><em>作者</em><p>这套我真的超爱！！</p></div>
+              </div>
+              <button aria-label="点赞">9</button>
+            </div>
+          </section>
+        </div>
+
+        <footer class="bottom-bar">
+          <button class="comment-input">说点什么...</button>
+          <button class="metric" aria-label="喜欢">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 1 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z" /></svg>
+            370
+          </button>
+          <button class="metric" aria-label="收藏">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6 6.6 1-4.8 4.7 1.1 6.6L12 17.2l-5.9 3.1 1.1-6.6L2.4 9 9 8Z" /></svg>
+            121
+          </button>
+          <button class="metric" aria-label="评论">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4Z" /></svg>
+            41
+          </button>
+        </footer>
+
+        <aside class="sheet" id="lensSheet" aria-hidden="true">
+          <div class="sheet-backdrop" data-close></div>
+          <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+            <div class="grabber"></div>
+            <div class="sheet-head">
+              <div>
+                <p>单品适配助手</p>
+                <h2 id="sheetTitle">低腰晴空蓝直筒裤</h2>
+              </div>
+              <button class="close" data-close aria-label="关闭">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+              </button>
+            </div>
+
+            <div class="step active" id="profileStep">
+              <div class="compact-copy">
+                不用离开当前笔记搜索，直接围绕这个单品看全站同款证据。
+              </div>
+              <div class="category-box">
+                <div>
+                  <span>识别到的单品线索</span>
+                  <strong>veryrareme 低腰晴空蓝直筒裤</strong>
+                </div>
+                <p>围绕同款与相似表述搜索：veryrareme、低腰、晴空蓝、直筒、垂感、硬不硬、卡不卡、裤长。</p>
+              </div>
+              <div class="concern-panel">
+                <p>全小红书本单品/类似单品高频关注点</p>
+                <div class="concern-chips" id="concernChips">
+                  <button class="active" data-concern="不想改裤长">不想改裤长</button>
+                  <button class="active" data-concern="怕卡胯">怕卡胯</button>
+                  <button data-concern="希望夏天不闷">夏天不闷</button>
+                  <button data-concern="想显腿直">显腿直</button>
+                  <button data-concern="通勤久坐舒服">久坐舒服</button>
+                  <button data-concern="浅蓝会不会显胖">浅蓝显胖吗</button>
+                </div>
+              </div>
+              <label class="free-text">
+                也可以直接说
+                <textarea id="concern" rows="3" placeholder="例如：不想改裤长、怕卡胯、希望夏天不闷、想显腿直"></textarea>
+              </label>
+              <button class="primary" id="generate">看这条适不适合我</button>
+            </div>
+
+            <div class="step" id="resultStep">
+              <section class="result-card">
+                <div class="result-top">
+                  <div>
+                    <p>帮你看了一眼</p>
+                    <h3 id="verdict">谨慎种草，适合先试穿</h3>
+                  </div>
+                  <div class="score-ring"><span id="score">72</span><small>推荐值</small></div>
+                </div>
+                <p class="why" id="whyText">
+                  它的垂感和浅蓝色符合你的清爽通勤偏好，但低腰和长裤脚对梨形、小个子有一点门槛。
+                </p>
+                <div class="score-grid" id="scoreGrid">
+                  <div class="score-row good"><span>垂感</span><div><i style="width: 88%"></i></div><strong>88</strong></div>
+                  <div class="score-row good"><span>硬度</span><div><i style="width: 82%"></i></div><strong>82</strong></div>
+                  <div class="score-row mid"><span>卡胯</span><div><i style="width: 68%"></i></div><strong>68</strong></div>
+                  <div class="score-row bad"><span>裤长</span><div><i style="width: 62%"></i></div><strong>62</strong></div>
+                </div>
+                <div class="evidence-summary">
+                  <strong>证据充分度</strong>
+                  <span>本帖证据：3 条</span>
+                  <span>全站同款：45 篇</span>
+                  <span>低信息评论：已降权</span>
+                  <span>仍缺：侧面视频/小个子裤长</span>
+                </div>
+                <div class="evidence">
+                  <h4>适配依据</h4>
+                  <blockquote><b>本帖评论：</b>“是垂感那种嘛”——作者回复“裤子嘛，是垂感的”。</blockquote>
+                  <blockquote><b>本帖评论：</b>“硬吗”——作者回复“个人感觉 不硬”。</blockquote>
+                  <blockquote><b>全站同款：</b>关于“低腰晴空蓝”的讨论里，裤长、浅色显胯、低腰卡不卡是最高频追问。</blockquote>
+                </div>
+                <div class="chips" id="insights">
+                  <span>卡胯风险：中</span>
+                  <span>裤长风险：偏高</span>
+                  <span>厚薄：适合春夏</span>
+                  <span>重复安利已降权</span>
+                </div>
+                <p class="ai-note">AI 不替你决定买不买，只把本帖和全站同款里的有效证据合在一起。求链接、闭眼入这类低信息评论已自动降权。</p>
+              </section>
+
+              <section class="sources">
+                <h4>参考来源</h4>
+                <div class="source-scroll">
+                  <a href="https://www.xiaohongshu.com/explore/veryrareme-jeans-001" target="_blank" rel="noreferrer">
+                    <strong>Veryrareme 藤姐同款低腰牛仔裤</strong>
+                    <span>来自笔记 · 05-14</span>
+                    <p>166/118 反馈 XS 不低腰，裤长偏友好。</p>
+                  </a>
+                  <a href="https://www.xiaohongshu.com/explore/veryrareme-jeans-002" target="_blank" rel="noreferrer">
+                    <strong>低腰晴空蓝实穿反馈</strong>
+                    <span>来自笔记 · 05-17</span>
+                    <p>浅蓝显胯争议较多，建议看侧面视频。</p>
+                  </a>
+                </div>
+              </section>
+
+              <section class="coach">
+                <h4>建议判断方向</h4>
+                <ul id="tips">
+                  <li>优先找同身高买家实拍，确认是否需要改裤长。</li>
+                  <li>梨形用户建议看侧面胯线，低腰款不要只看正面图。</li>
+                  <li>如果想通勤稳一点，搭短上衣会比宽松长 T 更显比例。</li>
+                </ul>
+              </section>
+
+              <section class="followup">
+                <h4>接着追问</h4>
+                <div class="quick-asks">
+                  <button data-question="有视频实穿吗？">有视频实穿吗？</button>
+                  <button data-question="160 以下要改裤长吗？">160 以下要改裤长吗？</button>
+                  <button data-question="浅蓝会不会显胯？">浅蓝会不会显胯？</button>
+                </div>
+                <div class="ask-row">
+                  <input id="followupInput" type="text" placeholder="接着问点什么..." />
+                  <button id="askFollowup" aria-label="发送追问">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z" /><path d="M22 2 11 13" /></svg>
+                  </button>
+                </div>
+                <div class="followup-answer" id="followupAnswer" hidden></div>
+                <div class="comment-card" id="commentCard" hidden>
+                  <p>可发到原帖评论区</p>
+                  <div id="commentText">宝宝有侧面/走动视频吗？想看裤长和胯线实穿效果～</div>
+                  <div class="comment-actions">
+                    <button id="copyComment">复制评论</button>
+                    <button id="goComment">去评论区问问</button>
+                  </div>
+                </div>
+                <button class="comment-draft" id="commentDraft" hidden>帮我写条评论问问</button>
+              </section>
+
+              <div class="actions">
+                <button class="secondary" id="backEdit">改关注点</button>
+                <button class="primary small" id="saveAnalysis">收藏这条分析</button>
+              </div>
+            </div>
+          </div>
+        </aside>
+        <div class="toast" id="toast" hidden>已保存到「我的种草记录」，之后可和其他同款对比。</div>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
